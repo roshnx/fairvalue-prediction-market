@@ -1,0 +1,22 @@
+out/
+external/vcpkg/
+vcpkg_installed/
+build/
+.cache/
+.idea/
+.vscode/
+.vs/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+*.user
+*.vcxproj*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Logs
+*.log
